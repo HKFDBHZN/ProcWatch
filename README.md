@@ -16,6 +16,16 @@
   支持热加载 / 卸载、`POST /api/plugins/import` 导入 zip 插件包
 - **托盘图标**（pystray）+ 可选开机自启
 
+## 下载（不用装 Python）
+
+到 **[Releases](https://github.com/HKFDBHZN/ProcWatch/releases/latest)** 下载 Windows x64 版：
+
+| 文件 | 怎么用 |
+|---|---|
+| `ProcWatch-1.0.0-portable.zip` | **绿色版**：解压到任意目录，双击 `ProcWatch.exe`（推荐） |
+| `ProcWatch-Setup-1.0.0.exe` | **安装版**：装到 `%LOCALAPPDATA%\ProcWatch`，自动建快捷方式 |
+| `ProcWatch-Portable.exe` | **单文件版**：双击即用（每次解到临时目录，启动稍慢） |
+
 ## 环境要求
 
 - Windows 10 / 11 x64

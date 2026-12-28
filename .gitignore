@@ -1,10 +1,10 @@
-__pycache__/
+﻿__pycache__/
 *.pyc
 config.json
 data/
 logs/
 dist/
-build/work/
+build/work*/
 *.bak-*
 plugins/*/
 !plugins/_template/
