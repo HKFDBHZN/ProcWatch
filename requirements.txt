@@ -1,0 +1,10 @@
+# ProcWatch 运行依赖
+# 实测环境：Windows 10/11 x64 + Python 3.14
+# 安装：python -m pip install -r requirements.txt
+
+psutil>=5.9          # 进程/磁盘/网络采样（app/sampler.py、app/navapi.py）
+pystray>=0.19        # 托盘图标（Windows 后端 pystray._win32）
+Pillow>=9.0          # pystray 的 win32 后端依赖；build/make_icon.py 用它生成 .ico
+
+# 仅构建时需要（运行不需要）：
+# pyinstaller>=6.0

@@ -1,0 +1,11 @@
+{
+  "name": "hello",
+  "title": "示例插件",
+  "version": "1.0.0",
+  "description": "ProcWatch 插件模板：最小可运行示例（hello world），复制本目录改造成新接口",
+  "entry": "plugin",
+  "enabled": false,
+  "overview_key": "hello",
+  "route_prefix": "/api/ext/hello",
+  "config_section": ""
+}

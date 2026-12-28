@@ -1,0 +1,90 @@
+{
+  "bind_host": "127.0.0.1",
+  "enable_ipv6": true,
+  "bind_host_v6": "::",
+  "port": 8600,
+  "sample_interval_s": 2,
+  "bucket_period_s": 300,
+  "retention_buckets": 2016,
+  "bucket_top_procs": 10,
+  "retention_events_days": 14,
+  "retention_mails_days": 30,
+  "dashboard_auto_open": false,
+  "display_names": {
+    "<原始进程名>": "<友好显示名>"
+  },
+  "mc": {
+    "check_interval_s": 30,
+    "connect_timeout_s": 5,
+    "fail_threshold": 3,
+    "servers": [
+      {
+        "name": "<服务器显示名>",
+        "host": "<MC_HOST>",
+        "port": 25565,
+        "protocol": "tcp",
+        "enabled": false
+      }
+    ]
+  },
+  "alerts": {
+    "recipient_email": "<YOUR_EMAIL@example.com>",
+    "mc_down": true,
+    "mc_recovery": false,
+    "high_cpu_alert": false,
+    "high_cpu_percent": 80,
+    "high_cpu_duration_min": 2,
+    "high_mem_alert": false,
+    "high_mem_percent": 92,
+    "resend_interval_min": 0
+  },
+  "mail": {
+    "mcp_url": "http://<MINE_MAIL_HOST>:<MINE_MAIL_PORT>/mcp",
+    "retry_interval_s": 60,
+    "sender_name": "ProcWatch 监控"
+  },
+  "nav": {
+    "enabled": true,
+    "history_minutes": 60,
+    "history_points": 240,
+    "snapshot_ttl_s": 2.0,
+    "cors_origin": "*",
+    "mcsm": {
+      "enabled": false,
+      "panel_url": "http://<MCSM_HOST>:<MCSM_PORT>",
+      "username": "<MCSM_USERNAME>",
+      "password": "<MCSM_PASSWORD>",
+      "daemon_id": "<MCSM_DAEMON_ID>",
+      "root": "<MCSM_ROOT_DIR>",
+      "log_lines": 10,
+      "log_size": "6kb"
+    },
+    "tunnels": [
+      {
+        "id": "<tunnel-id>",
+        "name": "<显示名>",
+        "kind": "frp",
+        "desc": "<说明>",
+        "processes": [
+          "<进程名.exe>"
+        ],
+        "labels": {
+          "<进程名.exe>": "<标签>"
+        }
+      },
+      {
+        "id": "<vpn-id>",
+        "name": "<显示名>",
+        "kind": "vpn",
+        "adapter": "<网卡名>",
+        "desc": "<说明>",
+        "processes": [
+          "<进程名.exe>"
+        ],
+        "labels": {
+          "<进程名.exe>": "<标签>"
+        }
+      }
+    ]
+  }
+}

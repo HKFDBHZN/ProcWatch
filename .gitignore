@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+config.json
+data/
+logs/
+dist/
+build/work/
+*.bak-*
+plugins/*/
+!plugins/_template/
